@@ -1,0 +1,78 @@
+/* DesignSystem theme: macOS (id: macOS) */
+:root {
+  --ds-color-accent: #007AFF;
+  --ds-color-accent-secondary: #007AFFCC;
+  --ds-color-background: #FFFFFF;
+  --ds-color-background-secondary: #969696E5;
+  --ds-color-surface: #FFFFFF;
+  --ds-color-surface-secondary: #FFFFFF;
+  --ds-text-primary: #000000D8;
+  --ds-text-secondary: #0000007F;
+  --ds-text-tertiary: #00000042;
+  --ds-text-quaternary: #00000019;
+  --ds-color-selection: #0063E1;
+  --ds-color-hover: #DCDCDC;
+  --ds-color-separator: #00000019;
+  --ds-color-border: #00000019;
+  --ds-color-success: #33C758;
+  --ds-color-warning: #FF8D28;
+  --ds-color-error: #FF373B;
+  --ds-color-info: #0088FF;
+  --ds-space-xxs: 2px;
+  --ds-space-xs: 4px;
+  --ds-space-sm: 8px;
+  --ds-space-md: 12px;
+  --ds-space-lg: 16px;
+  --ds-space-xl: 24px;
+  --ds-space-xxl: 32px;
+  --ds-space-xxxl: 48px;
+  --ds-radius-xs: 1.5px;
+  --ds-radius-sm: 3px;
+  --ds-radius-md: 6px;
+  --ds-radius-lg: 9px;
+  --ds-radius-xl: 12px;
+  --ds-radius-xxl: 18px;
+  --ds-radius-full: 9999px;
+  --ds-shadow-xs: 0px 1px 1px rgba(0, 0, 0, 0.032);
+  --ds-shadow-sm: 0px 1px 2px rgba(0, 0, 0, 0.064);
+  --ds-shadow-md: 0px 2px 4px rgba(0, 0, 0, 0.096);
+  --ds-shadow-lg: 0px 4px 8px rgba(0, 0, 0, 0.128);
+  --ds-shadow-xl: 0px 8px 16px rgba(0, 0, 0, 0.160);
+  --ds-font-family: system-ui, -apple-system, "SF Pro", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-weight-heading: 600;
+  --ds-font-weight-body: 400;
+  --ds-font-extra-large-title-size: 44px;
+  --ds-font-extra-large-title-2-size: 36px;
+  --ds-font-large-title-size: 26px;
+  --ds-font-title-size: 22px;
+  --ds-font-title-2-size: 17px;
+  --ds-font-title-3-size: 15px;
+  --ds-font-headline-size: 13px;
+  --ds-font-body-size: 13px;
+  --ds-font-callout-size: 12px;
+  --ds-font-subheadline-size: 11px;
+  --ds-font-footnote-size: 10px;
+  --ds-font-caption-size: 10px;
+  --ds-font-caption-2-size: 9px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ds-color-background: #1D1D1D;
+    --ds-color-background-secondary: #282828;
+    --ds-color-surface: #1D1D1D;
+    --ds-color-surface-secondary: #1D1D1D;
+    --ds-text-primary: #FFFFFFD8;
+    --ds-text-secondary: #FFFFFF8C;
+    --ds-text-tertiary: #FFFFFF3F;
+    --ds-text-quaternary: #FFFFFF19;
+    --ds-color-selection: #0058D1;
+    --ds-color-hover: #454545;
+    --ds-color-separator: #FFFFFF19;
+    --ds-color-border: #FFFFFF19;
+    --ds-color-success: #30D157;
+    --ds-color-warning: #FF9230;
+    --ds-color-error: #FF4245;
+    --ds-color-info: #0091FF;
+  }
+}

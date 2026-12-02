@@ -1,0 +1,72 @@
+/* DesignSystem theme: Vibrant (id: vibrant) */
+:root {
+  --ds-color-accent: #CB30E0;
+  --ds-color-accent-secondary: #FF2D54;
+  --ds-color-background: #F6F2F9;
+  --ds-color-background-secondary: #ECE6F2;
+  --ds-color-surface: #FFFFFF;
+  --ds-color-surface-secondary: #F9F7FC;
+  --ds-text-primary: #242226;
+  --ds-text-secondary: #6F6D72;
+  --ds-text-tertiary: #969499;
+  --ds-text-quaternary: #BDBBBF;
+  --ds-color-selection: #CB30E026;
+  --ds-color-hover: #CB30E014;
+  --ds-color-separator: #CB30E026;
+  --ds-color-border: #CB30E033;
+  --ds-color-success: #33C758;
+  --ds-color-warning: #FF8D28;
+  --ds-color-error: #FF373B;
+  --ds-color-info: #CB30E0;
+  --ds-space-xxs: 5px;
+  --ds-space-xs: 10px;
+  --ds-space-sm: 20px;
+  --ds-space-md: 30px;
+  --ds-space-lg: 40px;
+  --ds-space-xl: 60px;
+  --ds-space-xxl: 80px;
+  --ds-space-xxxl: 120px;
+  --ds-radius-xs: 3px;
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 12px;
+  --ds-radius-lg: 18px;
+  --ds-radius-xl: 24px;
+  --ds-radius-xxl: 36px;
+  --ds-radius-full: 9999px;
+  --ds-shadow-xs: 0px 1px 1px rgba(203, 48, 224, 0.052);
+  --ds-shadow-sm: 0px 1px 2px rgba(203, 48, 224, 0.104);
+  --ds-shadow-md: 0px 2px 4px rgba(203, 48, 224, 0.156);
+  --ds-shadow-lg: 0px 4px 8px rgba(203, 48, 224, 0.208);
+  --ds-shadow-xl: 0px 8px 16px rgba(203, 48, 224, 0.260);
+  --ds-font-family: "SF Pro Rounded", system-ui, -apple-system, sans-serif;
+  --ds-font-weight-heading: 700;
+  --ds-font-weight-body: 400;
+  --ds-font-extra-large-title-size: 44px;
+  --ds-font-extra-large-title-2-size: 36px;
+  --ds-font-large-title-size: 26px;
+  --ds-font-title-size: 22px;
+  --ds-font-title-2-size: 17px;
+  --ds-font-title-3-size: 15px;
+  --ds-font-headline-size: 13px;
+  --ds-font-body-size: 13px;
+  --ds-font-callout-size: 12px;
+  --ds-font-subheadline-size: 11px;
+  --ds-font-footnote-size: 10px;
+  --ds-font-caption-size: 10px;
+  --ds-font-caption-2-size: 9px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ds-color-accent: #DB33F2;
+    --ds-color-accent-secondary: #FF375F;
+    --ds-color-selection: #DB33F226;
+    --ds-color-hover: #DB33F214;
+    --ds-color-separator: #DB33F226;
+    --ds-color-border: #DB33F233;
+    --ds-color-success: #30D157;
+    --ds-color-warning: #FF9230;
+    --ds-color-error: #FF4245;
+    --ds-color-info: #DB33F2;
+  }
+}
